@@ -1,6 +1,6 @@
 # NFL +EV report: 2026 week 16
 
-_Generated Wed Dec 23 01:19 ET (06:19 UTC)_
+_Generated Wed Dec 23 09:08 ET (14:08 UTC)_
 
 ## Odds API quota
 
@@ -43,42 +43,42 @@ Spreads are the home team's expected margin (+ = home favoured). `market` is the
 
 ## Injury impact
 
-Source: ESPN live feed, fetched Wed Dec 23 01:19 ET (06:19 UTC).
+Source: ESPN live feed, fetched Wed Dec 23 09:08 ET (14:08 UTC).
 
 | team | pts | biggest losses |
 |---|---|---|
-| PIT | -3.4 | Mason Rudolph (QB, Out) -3.0; Keeanu Benton (DT, Questionable) -0.1; Donte Kent (CB, Out, backup) -0.1 |
+| PIT | -3.4 | Mason Rudolph (QB, Out) -3.0; Donte Kent (CB, Out, backup) -0.1; Mason McCormick (G, Out, backup) -0.1 |
 | NO | -2.9 | Tyler Shough (QB, Out) -1.7; Barion Brown (WR, Out) -0.7; Martin Emerson Jr. (CB, Questionable) -0.2 |
 | JAX | -2.8 | Trevor Lawrence (QB, Questionable) -2.6; Daniel Faalele (G, Questionable) -0.1; Cole Van Lanen (OT, Out, backup) -0.1 |
 | CIN | -2.7 | Joe Burrow (QB, Questionable) -2.0; Swayze Bozeman (LB, Out) -0.3; Chase Brown (RB, Questionable) -0.2 |
-| PHI | -2.5 | Joe Milton III (QB, Doubtful) -1.4; Saquon Barkley (RB, Questionable) -0.2; Jonathan Jones (CB, Questionable) -0.2 |
+| PHI | -2.5 | Joe Milton III (QB, Doubtful) -1.4; Jonathan Jones (CB, Questionable) -0.2; Saquon Barkley (RB, Questionable) -0.2 |
 | GB | -1.7 | Brandon Cisse (CB, Doubtful) -0.4; Warren Brinson (DT, Out) -0.4; Lukas Van Ness (DE, Questionable) -0.2 |
-| WAS | -1.2 | Antonio Williams (WR, Questionable) -0.2; Charles Omenihu (DE, Questionable) -0.2; Amik Robertson (CB, Questionable) -0.2 |
+| WAS | -1.2 | Amik Robertson (CB, Questionable) -0.2; Antonio Williams (WR, Questionable) -0.2; Charles Omenihu (DE, Questionable) -0.2 |
 | CHI | -1.2 | Kyler Gordon (CB, Doubtful) -0.4; Cam Lewis (CB, Questionable) -0.2; Colston Loveland (TE, Questionable) -0.1 |
 | LA | -1.1 | Omar Speights (LB, Doubtful) -0.3; Myles Garrett (DE, Questionable) -0.2; Josh Wallace (CB, Questionable) -0.2 |
-| MIN | -0.9 | Kyle Van Noy (LB, Doubtful) -0.3; James Pierre (CB, Questionable) -0.2; Carson Wentz (QB, Questionable, backup) -0.2 |
-| ARI | -0.8 | Kedon Slovis (QB, Questionable, backup) -0.2; Hjalte Froholdt (C, Out, backup) -0.1; L.J. Collier (DE, Out, backup) -0.1 |
-| NYG | -0.8 | Paulson Adebo (CB, Questionable) -0.2; Francis Mauigoa (OT, Questionable) -0.2; Deonte Banks (CB, Questionable) -0.2 |
-| NE | -0.7 | Drake Maye (QB, Out, backup) -0.6; TreVeyon Henderson (RB, Out, backup) -0.1; Caleb Lomu (OT, Out, backup) -0.1 |
+| MIN | -0.9 | Kyle Van Noy (LB, Doubtful) -0.3; Carson Wentz (QB, Questionable, backup) -0.2; James Pierre (CB, Questionable) -0.2 |
+| ARI | -0.8 | Kedon Slovis (QB, Questionable, backup) -0.2; Wydett Williams Jr. (S, Questionable) -0.1; L.J. Collier (DE, Out, backup) -0.1 |
+| NYG | -0.8 | Deonte Banks (CB, Questionable) -0.2; Paulson Adebo (CB, Questionable) -0.2; Francis Mauigoa (OT, Questionable) -0.2 |
+| NE | -0.7 | Drake Maye (QB, Out, backup) -0.6; Caleb Lomu (OT, Out, backup) -0.1; TreVeyon Henderson (RB, Out, backup) -0.1 |
 | HOU | -0.7 | Ed Ingram (G, Doubtful) -0.3; Dylan Horton (DE, Out, backup) -0.1; Dominique Robinson (DE, Out, backup) -0.1 |
-| CAR | -0.7 | Devin Lloyd (LB, Doubtful) -0.3; Ikem Ekwonu (OT, Out, backup) -0.1; Xavier Legette (WR, Out, backup) -0.1 |
+| CAR | -0.7 | Devin Lloyd (LB, Doubtful) -0.3; Xavier Legette (WR, Out, backup) -0.1; Jaycee Horn (CB, Out, backup) -0.1 |
 | CLE | -0.7 | Quinshon Judkins (RB, Questionable) -0.2; Tyson Campbell (CB, Questionable) -0.2; Tytus Howard (OT, Questionable) -0.2 |
-| DET | -0.7 | Amon-Ra St. Brown (WR, Questionable) -0.2; Thomas Harper (S, Out, backup) -0.1; Giovanni Manu (OT, Out, backup) -0.1 |
-| SEA | -0.7 | Josh Jobe (CB, Questionable) -0.2; Zach Charbonnet (RB, Questionable) -0.2; George Holani (RB, Out, backup) -0.1 |
+| DET | -0.7 | Amon-Ra St. Brown (WR, Questionable) -0.2; Joe Bachie (LB, Out, backup) -0.1; Blake Miller (OT, Out, backup) -0.1 |
+| SEA | -0.7 | Zach Charbonnet (RB, Questionable) -0.2; Josh Jobe (CB, Questionable) -0.2; Quenton Nelson (G, Questionable) -0.1 |
 | KC | -0.7 | Felix Anudike-Uzomah (DE, Doubtful) -0.4; Jaylon Moore (OT, Questionable) -0.2; Melvin Smith Jr. (CB, Out, backup) -0.1 |
-| IND | -0.7 | Justin Walley (CB, Questionable) -0.2; Arden Key (DE, Questionable) -0.2; Alec Pierce (WR, Out, backup) -0.1 |
-| BAL | -0.6 | Nate Wiggins (CB, Questionable) -0.2; Roger Rosengarten (OT, Questionable) -0.2; Trey Hendrickson (LB, Out, backup) -0.1 |
-| TB | -0.6 | Bucky Irving (RB, Questionable) -0.2; Tristan Wirfs (OT, Questionable) -0.2; Antoine Winfield Jr. (S, Questionable) -0.1 |
-| TEN | -0.5 | Carnell Tate (WR, Questionable) -0.2; John Franklin-Myers (DE, Questionable) -0.2; James Williams Sr. (LB, Out, backup) -0.1 |
-| MIA | -0.5 | Ollie Gordon II (RB, Questionable) -0.2; Trey Moore (LB, Out, backup) -0.1; Jonah Savaiinaea (G, Questionable) -0.1 |
+| IND | -0.7 | Justin Walley (CB, Questionable) -0.2; Arden Key (DE, Questionable) -0.2; Will Mallory (TE, Out, backup) -0.1 |
+| BAL | -0.6 | Nate Wiggins (CB, Questionable) -0.2; Roger Rosengarten (OT, Questionable) -0.2; Devontez Walker (WR, Out, backup) -0.1 |
+| TB | -0.6 | Bucky Irving (RB, Questionable) -0.2; Tristan Wirfs (OT, Questionable) -0.2; Kameron Johnson (WR, Out, backup) -0.1 |
+| TEN | -0.5 | Carnell Tate (WR, Questionable) -0.2; John Franklin-Myers (DE, Questionable) -0.2; Jackson Slater (G, Out, backup) -0.1 |
+| MIA | -0.5 | Ollie Gordon II (RB, Questionable) -0.2; Dante Trader Jr. (S, Questionable) -0.1; Trey Moore (LB, Out, backup) -0.1 |
 | SF | -0.5 | Deommodore Lenoir (CB, Questionable) -0.2; Mike Evans (WR, Questionable) -0.2; De'Zhaun Stribling (WR, Out, backup) -0.1 |
-| DEN | -0.5 | Mike McGlinchey (OT, Questionable) -0.2; Alex Singleton (LB, Questionable) -0.1; Jonathon Cooper (LB, Questionable) -0.1 |
+| DEN | -0.5 | Mike McGlinchey (OT, Questionable) -0.2; Caleb Lohner (TE, Out, backup) -0.1; Jonathon Cooper (LB, Questionable) -0.1 |
 | LAC | -0.5 | Donte Jackson (CB, Questionable) -0.2; Isaiah World (OT, Out, backup) -0.1; Kimani Vidal (RB, Doubtful, backup) -0.1 |
-| ATL | -0.5 | Bijan Robinson (RB, Questionable) -0.2; Drake London (WR, Questionable) -0.2 |
-| DAL | -0.4 | Cobie Durant (CB, Questionable) -0.2; LT Overton (DT, Out, backup) -0.1; Jake Ferguson (TE, Questionable) -0.1 |
-| BUF | -0.4 | Greg Rousseau (LB, Questionable) -0.1; Zane Durant (DT, Out, backup) -0.1; Joshua Palmer (WR, Out, backup) -0.1 |
+| ATL | -0.5 | Drake London (WR, Questionable) -0.2; Bijan Robinson (RB, Questionable) -0.2 |
+| DAL | -0.4 | Cobie Durant (CB, Questionable) -0.2; Jake Ferguson (TE, Questionable) -0.1; T.J. Bass (G, Out, backup) -0.1 |
+| BUF | -0.4 | Zane Durant (DT, Out, backup) -0.1; Dee Alford (CB, Out, backup) -0.1; Greg Rousseau (LB, Questionable) -0.1 |
 | LV | -0.3 | Maxx Crosby (DE, Questionable) -0.2; Trey Zuhn III (C, Questionable) -0.1 |
-| NYJ | -0.3 | Tyler Baron (DE, Out, backup) -0.1; Blake Freeland (OT, Out, backup) -0.1; Dylan Parham (G, Questionable) -0.1 |
+| NYJ | -0.3 | Tyler Baron (DE, Out, backup) -0.1; Dylan Parham (G, Questionable) -0.1; Blake Freeland (OT, Out, backup) -0.1 |
 
 ---
-Latest odds snapshot: Sun Dec 20 14:26 ET (19:26 UTC). Latest injury fetch: Wed Dec 23 01:19 ET (06:19 UTC). Prices move; check the book before betting.
+Latest odds snapshot: Sun Dec 20 14:26 ET (19:26 UTC). Latest injury fetch: Wed Dec 23 09:08 ET (14:08 UTC). Prices move; check the book before betting.
